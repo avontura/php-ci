@@ -54,7 +54,7 @@ ADD --checksum=sha256:${PNPM_SHA256} \
     https://github.com/pnpm/pnpm/releases/download/v${PNPM_VERSION}/pnpm-linux-x64.tar.gz \
     /pnpm.tar.gz
 
-FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db AS base
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd AS base
 
 # Every RUN in every stage stops at its first failing command, including one on
 # the left of a pipe: /bin/sh has no pipefail, so in `curl ... | gpg` a failed
